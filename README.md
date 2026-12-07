@@ -1,6 +1,7 @@
 ## Hi, I'm Ketevan 👋
 
 Computer Science student at Batumi Shota Rustaveli State University (graduating July 2027), focused on **AI engineering**: LLM agents, RAG and the data behind them.
+
 Erasmus+ exchange at the Polytechnic Institute of Castelo Branco, Portugal.
 
 🔎 **Open to internships** in AI engineering and data, in Batumi, Tbilisi or remote.
@@ -18,9 +19,9 @@ Erasmus+ exchange at the Polytechnic Institute of Castelo Branco, Portugal.
 
 ### 🛠️ Tools I work with
 
-**AI:** LangGraph · LangChain · RAG · OpenAI API · prompt design and LLM-as-judge evaluation
-**Backend & data:** Python · FastAPI · SQL (T-SQL, PL/SQL) · pdfplumber
-**Frontend & deploy:** Next.js · TypeScript · Streamlit · Vercel · Render
+- **AI:** LangGraph · LangChain · RAG · OpenAI API · prompt design and LLM-as-judge evaluation
+- **Backend & data:** Python · FastAPI · SQL (T-SQL, PL/SQL) · pdfplumber
+- **Frontend & deploy:** Next.js · TypeScript · Streamlit · Vercel · Render
 
 ### 🌱 Currently
 
