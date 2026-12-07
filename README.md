@@ -2,7 +2,7 @@
 
 Computer Science student at Batumi Shota Rustaveli State University (graduating July 2027), focused on **AI engineering**: LLM agents, RAG and the data behind them.
 
-Erasmus+ exchange at the Polytechnic Institute of Castelo Branco, Portugal.
+Erasmus+ exchange semester at the Polytechnic Institute of Castelo Branco, Portugal (fall 2025).
 
 🔎 **Open to internships** in AI engineering and data, in Batumi, Tbilisi or remote.
 
@@ -27,8 +27,7 @@ Erasmus+ exchange at the Polytechnic Institute of Castelo Branco, Portugal.
 
 - Learning in the *AI Engineering with Python* program (IT Academy STEP)
 - Building evaluation sets and tests for LLM agents
-- Strengthening data structures & algorithms
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/ketevan-davitadze-8507a2330)
+[LinkedIn](https://www.linkedin.com/in/ketevan-davitadze-8507a2330) · ketevandavitadze05@gmail.com
